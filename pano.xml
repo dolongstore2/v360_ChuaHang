@@ -1,0 +1,797 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour appversion="6.1.2" start="node2" apprev="17873">
+  <panorama id="node2">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="182.207">
+      <start fov="81.21" tilt="5.07" pan="143.34" projection="4"/>
+      <flyin fov="81.21" tilt="5.07" pan="143.34" projection="4"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 10:51 SA" latitude="10.677111" info="" title="Điểm bắt đầu tham quan Chùa Hang" author="" longitude="105.072083" nodeid="node2" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node4}" target="$fwd" skinid="ht_node" id="Point01" tilt="8.68" title="Chánh điện" distance="19.6469" pan="142.86" description=""/>
+      <hotspot url="{node3}" target="174.0/-3.4/70.7" skinid="ht_node" id="Point02" tilt="-1.09" title="Chiếu nghỉ" distance="8.73029" pan="150.06" description=""/>
+      <hotspot url="{node5}" target="$fwd" skinid="ht_node" id="Point03" tilt="6.54" title="Bậc thềm cửa" pan="146.69" description=""/>
+      <hotspot url="{node6}" target="" skinid="ht_node" id="Point04" tilt="19.38" title="Cửa điện Phật Di lặc" distance="18.6775" pan="-253.09" description=""/>
+      <hotspot url="{node9}" target="$fwd" skinid="ht_node" id="Point06" tilt="16.51" title="Điện Địa Tạng Vương Bồ tát" pan="96.0606" description=""/>
+      <hotspot url="{node10}" target="$fwd" skinid="ht_node" id="Point05" tilt="18.36" title="Đường lên chánh Điện" pan="87.7282" description=""/>
+      <hotspot url="" target="_blank" skinid="ht_sound_node" id="Point07" tilt="-0.68" title="" pan="-221.99" description=""/>
+    </hotspots>
+    <media>
+      <sound pansize="10.000" level="1.000" tiltsize="10.000" id="_background" loop="1" ambientlevel="0.000" tilt="-1.000" field="90.000" mode="0" pan="-1.000" nodechangekeep="0" startmutedmobile="0">
+        <source url="media/NhacPhatKhongLoiHay-VA-4535049.mp3"/>
+      </sound>
+      <sound pansize="10.000" level="1.000" tiltsize="10.000" id="Element01" loop="-1" ambientlevel="0.000" tilt="-0.300" field="90.000" mode="2" pan="-218.820" nodechangekeep="0" startmutedmobile="0">
+        <source url="media/GioiThieu_ChuaHang.mp3"/>
+      </sound>
+    </media>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="-2" levelbiashidpi="1.000" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="-156.785">
+      <start fov="70.73" tilt="2.6" pan="175.85" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 10:51 SA" latitude="10.677167" info="" title="Chiếu nghỉ" author="" longitude="105.072139" nodeid="node3" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node4}" target="$fwd" skinid="ht_node" id="Point01" tilt="0" title="Chánh điện" distance="11.0134" pan="-189.856" description=""/>
+      <hotspot url="{node5}" target="178.7/-3.9/102.7" skinid="ht_node" id="Point02" tilt="-9.18" title="Bậc thềm cửa" distance="2.6657" pan="-183.28" description=""/>
+      <hotspot url="{node6}" target="-173.5/-0.8/70.7" skinid="ht_node" id="Point03" tilt="12.54" title="Cửa điện Phật Di lặc" pan="-251.01" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node5">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="-3" levelbiashidpi="1.000" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="-151.486">
+      <start fov="102.72" tilt="-4.52" pan="178.02" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="102.72" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 10:53 SA" latitude="10.67718906" info="" title="Bậc thềm cửa" author="" longitude="105.07214855" nodeid="node5" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node3}" target="-10.3/-10.9/70.7" skinid="ht_node" id="Point01" tilt="-44.52" title="Chiếu nghỉ" distance="2.6657" pan="-355.82" description=""/>
+      <hotspot url="{node4}" target="6.5/0.1/70.7" skinid="ht_node" id="Point02" tilt="-25.84" title="Chánh điện" pan="-194.92" description=""/>
+      <hotspot url="{node2}" target="108.4/3.3/70.7" skinid="ht_node" id="Point03" tilt="-22.89" title="Điểm bắt đầu tham quan Chùa Hang" distance="11.2536" pan="-354.63" description=""/>
+      <hotspot url="{node6}" target="180.0/-3.8/70.7" skinid="ht_node" id="Point04" tilt="7.54" title="Cửa điện Phật Di lặc" pan="-261.95" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node4">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="50.8404">
+      <start fov="100" tilt="0" pan="0" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 10:52 SA" latitude="10.677250" info="" title="Chánh điện" author="" longitude="105.072194" nodeid="node4" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node6}" target="179.4/-5.0/70.7" skinid="ht_node" id="Point01" tilt="-13.6" title="Phat Di Lac" distance="11.2654" pan="-125.09" description="Phật Di Lạc "/>
+      <hotspot url="{node2}" target="98.7/5.7/70.7" skinid="ht_node" id="Point02" tilt="-13.95" title="Điểm bắt đầu tham quan Chùa Hang" distance="19.6469" pan="-169.45" description="Cổng "/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node6">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="-1" levelbiashidpi="1.000" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="214.63">
+      <start fov="70.73" tilt="-5.64" pan="-177.19" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 10:55 SA" latitude="10.67716237" info="" title="Cửa điện Phật Di lặc" author="" longitude="105.07224574" nodeid="node6" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node7}" target="162.9/-3.7/70.7" skinid="ht_node" id="Point01" tilt="-11.57" title="Điện Phật Di lặc" pan="196.59" description=""/>
+      <hotspot url="{node6}" target="$fwd" skinid="ht_node" id="Point02" tilt="0" title="Cửa điện Phật Di lặc" pan="304.63" description=""/>
+      <hotspot url="{node6}" target="$fwd" skinid="ht_node" id="Point03" tilt="0" title="Cửa điện Phật Di lặc" pan="304.63" description=""/>
+      <hotspot url="{node9}" target="166.2/-2.6/70.7" skinid="ht_node" id="Point04" tilt="3.88" title="Điện Địa Tạng Vương Bồ tát" pan="101.96" description=""/>
+      <hotspot url="" target="_blank" skinid="ht_sound_node" id="Point05" tilt="-9.58" title="" pan="-187.57" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node7">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="-2" levelbiashidpi="1.000" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="223.069">
+      <start fov="70.73" tilt="-5.06" pan="158.13" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 10:55 SA" latitude="10.677250" info="" title="Điện Phật Di lặc" author="" longitude="105.072306" nodeid="node7" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node6}" target="133.7/-7.1/70.7" skinid="ht_node" id="Point01" tilt="-9.88" title="Cửa điện Phật Di lặc" pan="9.98999" description=""/>
+      <hotspot url="{node9}" target="166.6/1.0/70.7" skinid="ht_node" id="Point02" tilt="-3.78" title="Điện Địa Tạng Vương Bồ tát" pan="26.1261" description=""/>
+      <hotspot url="" target="_blank" skinid="ht_sound_node" id="Point03" tilt="-11.85" title="" pan="-191.06" description=""/>
+    </hotspots>
+    <media>
+      <sound pansize="10.000" level="1.000" tiltsize="10.000" id="Element01" loop="-1" ambientlevel="0.000" tilt="-10.810" field="90.000" mode="2" pan="-187.930" nodechangekeep="0" startmutedmobile="0">
+        <source url="media/DatMaSuTo.mp3"/>
+      </sound>
+    </media>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node9">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="234.043">
+      <start fov="70.73" tilt="-4.15" pan="168.05" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 10:58 SA" latitude="10.67711624" info="" title="Điện Địa Tạng Vương Bồ tát" author="" longitude="105.07231146" nodeid="node9" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node2}" target="$fwd" skinid="ht_node" id="Point01" tilt="0" title="Điểm bắt đầu tham quan Chùa Hang" distance="24.9706" pan="325.38" description=""/>
+      <hotspot url="{node9}" target="$fwd" skinid="ht_node" id="Point02" tilt="0" title="Điện Địa Tạng Vương Bồ tát" pan="234.043" description=""/>
+      <hotspot url="{node9}" target="$fwd" skinid="ht_node" id="Point03" tilt="0" title="Điện Địa Tạng Vương Bồ tát" pan="234.043" description=""/>
+      <hotspot url="{node10}" target="$fwd" skinid="ht_node" id="Point04" tilt="0" title="Đường lên chánh Điện" distance="19.1529" pan="85.9064" description=""/>
+      <hotspot url="{node6}" target="$fwd" skinid="ht_node" id="Point05" tilt="0" title="Cửa điện Phật Di lặc" distance="8.82501" pan="288.505" description=""/>
+      <hotspot url="{node7}" target="$fwd" skinid="ht_node" id="Point06" tilt="0" title="Điện Phật Di lặc" distance="14.8854" pan="236.34" description=""/>
+      <hotspot url="{node12}" target="-2.3/-0.6/70.7" skinid="ht_node" id="Point07" tilt="0" title="Quan Thế Âm Bồ tát" pan="138.7" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node10">
+    <input levelingpitch="-2" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="212.527">
+      <start fov="70.73" tilt="-1.18" pan="81.96" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 10:59 SA" latitude="10.67696995" info="" title="Đường lên chánh Điện" author="" longitude="105.07240399" nodeid="node10" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node9}" target="$fwd" skinid="ht_node" id="Point01" tilt="0" title="Điện Địa Tạng Vương Bồ tát" distance="19.1529" pan="244.39" description=""/>
+      <hotspot url="{node10}" target="$fwd" skinid="ht_node" id="Point02" tilt="0" title="Đường lên chánh Điện" pan="302.527" description=""/>
+      <hotspot url="{node10}" target="$fwd" skinid="ht_node" id="Point03" tilt="0" title="Đường lên chánh Điện" pan="302.527" description=""/>
+      <hotspot url="{node12}" target="$fwd" skinid="ht_node" id="Point04" tilt="0" title="Quan Thế Âm Bồ tát" distance="14.8326" pan="174.747" description=""/>
+      <hotspot url="{node13}" target="-103.6/0.0/70.7" skinid="ht_node" id="Point05" tilt="11.88" title="Đường lên chánh Điện – Hồ Bông Súng" pan="85.35" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node13">
+    <input levelingpitch="-2" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="34.1036">
+      <start fov="70.73" tilt="-2.1" pan="-89.07" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 11:01 SA" latitude="10.676806" info="" title="Đường lên chánh Điện – Hồ Bông Súng" author="" longitude="105.072556" nodeid="node13" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node15}" target="-9.8/-3.3/70.7" skinid="ht_node" id="Point01" tilt="-1.31" title="Tượng Phật Di Lặc" pan="16.81" description=""/>
+      <hotspot url="{node10}" target="$fwd" skinid="ht_node" id="Point02" tilt="-19.09" title="Đường lên chánh Điện" pan="96.8309" description=""/>
+      <hotspot url="{node11}" target="-163.8/-15.4/70.7" skinid="ht_node" id="Point03" tilt="-12.22" title="Hồ Bông Súng" pan="44.8125" description=""/>
+      <hotspot url="{node14}" target="-54.3/-6.3/70.7" skinid="ht_node" id="Point04" tilt="0" title="Góc hồ Bông Súng" pan="-55.9" description=""/>
+      <hotspot url="{node12}" target="-2.0/-0.1/70.7" skinid="ht_node" id="Point05" tilt="-2.34" title="Quan Thế Âm Bồ tát" pan="50.99" description=""/>
+      <hotspot url="{node21}" target="$fwd" skinid="ht_node" id="Point06" tilt="0" title="Đường lên đỉnh núi" distance="28.441" pan="-133.697" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node12">
+    <input levelingpitch="-1" width="1520" height="1520" levelbias="0.400" levelingroll="1" levelbiashidpi="1.000" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="42.6267">
+      <start fov="100" tilt="0" pan="0" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 11:00 SA" latitude="10.67707538" info="" title="Quan Thế Âm Bồ tát" author="" longitude="105.07248715" nodeid="node12" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node10}" target="$fwd" skinid="ht_node" id="Point01" tilt="0" title="Đường lên chánh Điện" distance="14.8326" pan="184.847" description=""/>
+      <hotspot url="{node12}" target="$fwd" skinid="ht_node" id="Point02" tilt="0" title="Quan Thế Âm Bồ tát" pan="132.627" description=""/>
+      <hotspot url="{node12}" target="$fwd" skinid="ht_node" id="Point03" tilt="0" title="Quan Thế Âm Bồ tát" pan="132.627" description=""/>
+      <hotspot url="{node11}" target="$fwd" skinid="ht_node" id="Point04" tilt="0" title="Hồ Bông Súng" pan="-167.84" description=""/>
+      <hotspot url="{node15}" target="$fwd" skinid="ht_node" id="Point05" tilt="0" title="Tượng Phật Di Lặc" pan="-100.38" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node11">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="-2" levelbiashidpi="1.000" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="-117.809">
+      <start fov="70.73" tilt="-11.32" pan="-88.8" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 10:59 SA" latitude="10.67692251" info="" title="Hồ Bông Súng" author="" longitude="105.07252068" nodeid="node11" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node12}" target="$fwd" skinid="ht_node" id="Point01" tilt="0" title="Quan Thế Âm Bồ tát" distance="17.3887" pan="-105.646" description=""/>
+      <hotspot url="{node11}" target="$fwd" skinid="ht_node" id="Point02" tilt="0" title="Hồ Bông Súng" pan="-27.809" description=""/>
+      <hotspot url="{node11}" target="$fwd" skinid="ht_node" id="Point03" tilt="0" title="Hồ Bông Súng" pan="-27.809" description=""/>
+      <hotspot url="{node15}" target="$fwd" skinid="ht_node" id="Point04" tilt="0" title="Tượng Phật Di Lặc" distance="7.66338" pan="-188.481" description=""/>
+      <hotspot url="{node13}" target="$fwd" skinid="ht_node" id="Point05" tilt="0" title="Đường lên chánh Điện – Hồ Bông Súng" distance="13.518" pan="-281.22" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node14">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="-138.683">
+      <start fov="70.73" tilt="-1.84" pan="-50.88" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 11:02 SA" latitude="10.676806" info="" title="Góc hồ Bông Súng" author="" longitude="105.072639" nodeid="node14" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node15}" target="-11.4/2.1/70.7" skinid="ht_node" id="Point01" tilt="-10.35" title="Tượng Phật Di Lặc" pan="-114.91" description=""/>
+      <hotspot url="{node13}" target="$fwd" skinid="ht_node" id="Point02" tilt="0" title="Đường lên chánh Điện – Hồ Bông Súng" distance="9.0694" pan="-48.683" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node15">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start fov="70.73" tilt="1.05" pan="-9.1" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 11:03 SA" latitude="10.67694532" info="" title="Tượng Phật Di Lặc" author="" longitude="105.07258686" nodeid="node15" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node11}" target="$fwd" skinid="ht_node" id="Point01" tilt="0" title="Hồ Bông Súng" distance="7.66338" pan="109.328" description=""/>
+      <hotspot url="{node13}" target="$fwd" skinid="ht_node" id="Point02" tilt="0" title="Đường lên chánh Điện – Hồ Bông Súng" distance="15.8544" pan="167.72" description=""/>
+      <hotspot url="{node14}" target="$fwd" skinid="ht_node" id="Point03" tilt="0" title="Góc hồ Bông Súng" distance="16.5061" pan="-159.808" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node16">
+    <input levelingpitch="-2" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node16/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="-129.121">
+      <start fov="70.73" tilt="1.8" pan="65.41" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 11:12 SA" latitude="10.67657940" info="" title="Sảnh Phật Tổ 2" author="" longitude="105.07269518" nodeid="node16" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node18}" target="$fwd" skinid="ht_node" id="Point01" tilt="0" title="Sảnh Phật Tổ 3" distance="4.71367" pan="-299.957" description=""/>
+      <hotspot url="{node17}" target="$fwd" skinid="ht_node" id="Point02" tilt="0" title="Sảnh Phật Tổ " distance="4.03136" pan="1.07695" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node17">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="1" levelbiashidpi="1.000" leveltileurl="tiles/node17/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="94.5203">
+      <start fov="70.73" tilt="4.06" pan="18.52" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 11:13 SA" latitude="10.676556" info="" title="Sảnh Phật Tổ " author="" longitude="105.072667" nodeid="node17" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node18}" target="-40.3/-5.4/70.7" skinid="ht_node" id="Point01" tilt="-15.61" title="Sảnh Phật Tổ 3" pan="-22" description=""/>
+      <hotspot url="{node16}" target="66.1/-4.4/70.7" skinid="ht_node" id="Point02" tilt="-15.75" title="Sảnh Phật Tổ 2" pan="55.1" description=""/>
+      <hotspot url="{node20}" target="-160.6/0.0/70.7" skinid="ht_node" id="Point03" tilt="-20.4" title="Duong len hang" pan="-55.86" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node18">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node18/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start fov="100" tilt="0" pan="0" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 11:13 SA" latitude="10.67653755" info="" title="Sảnh Phật Tổ 3" author="" longitude="105.07270205" nodeid="node18" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node16}" target="$fwd" skinid="ht_node" id="Point01" tilt="0" title="Sảnh Phật Tổ 2" distance="4.71367" pan="9.16378" description=""/>
+      <hotspot url="{node17}" target="$fwd" skinid="ht_node" id="Point02" tilt="0" title="Sảnh Phật Tổ " distance="4.34478" pan="61.8236" description=""/>
+      <hotspot url="{node19}" target="-33.2/3.8/70.0" skinid="ht_node" id="Point03" tilt="-17.92" title="Hang 2 Rắn thần" distance="3.13048" pan="-73.82" description=""/>
+      <hotspot url="{node20}" target="-163.0/5.4/70.7" skinid="ht_node" id="Point04" tilt="-29.31" title="Duong len hang" pan="-249.75" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node19">
+    <input levelingpitch="-2" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node19/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start fov="70" tilt="3.35" pan="-26.61" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="30/05/2022 6:55 CH" latitude="10.67654032" info="" title="Hang 2 Rắn thần" author="" longitude="105.07273056" nodeid="node19" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node18}" target="$fwd" skinid="ht_node" id="Point01" tilt="0" title="Sảnh Phật Tổ 3" distance="3.13048" pan="95.6465" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node20">
+    <input levelingpitch="3" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node20/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start fov="70.73" tilt="6.11" pan="-154.8" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="2022:05:29 11:14:47" latitude="10.67653110" info="" title="Duong len hang" author="" longitude="105.07267591" nodeid="node20" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node17}" target="$fwd" skinid="ht_node" id="Point01" tilt="0" title="Sảnh Phật Tổ " distance="2.93494" pan="19.3736" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node21">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node21/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start fov="70.73" tilt="-3.87" pan="-151.85" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 11:15 SA" latitude="10.676556" info="" title="Đường lên đỉnh núi" author="" longitude="105.072611" nodeid="node21" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node17}" target="18.0/-1.3/70.7" skinid="ht_node" id="Point01" tilt="21.17" title="Sảnh Phật Tổ " pan="-138.86" description=""/>
+      <hotspot url="{node13}" target="$fwd" skinid="ht_node" id="Point02" tilt="0" title="Đường lên chánh Điện – Hồ Bông Súng" distance="28.441" pan="12.1991" description=""/>
+      <hotspot url="{node24}" target="$fwd" skinid="ht_node" id="Point03" tilt="0" title="Gioi Trung Ngan" distance="26.2348" pan="126.096" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node22">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="-1" levelbiashidpi="1.000" leveltileurl="tiles/node22/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start fov="70.73" tilt="-3.37" pan="-176.67" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 11:16 SA" latitude="10.676306" info="" title="Tượng Phật Bà Quan Thế Âm Bồ Tát" author="" longitude="105.072500" nodeid="node22" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node23">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="-2" levelbiashidpi="1.000" leveltileurl="tiles/node23/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start fov="70.73" tilt="0" pan="0" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 11:17 SA" latitude="10.676278" info="" title="Tượng Phật Bà Quan Thế Âm Bồ Tát 2" author="" longitude="105.072528" nodeid="node23" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node24">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node24/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start fov="70.73" tilt="-12.24" pan="167.97" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 11:18 SA" latitude="10.676417" info="" title="Gioi Trung Ngan" author="" longitude="105.072417" nodeid="node24" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node21}" target="$fwd" skinid="ht_node" id="Point01" tilt="0" title="Đường lên đỉnh núi" distance="26.2348" pan="-53.9036" description=""/>
+      <hotspot url="{node25}" target="$fwd" skinid="ht_node" id="Point02" tilt="0" title="IMG_20220529_111930_00_756.insp" distance="15.1885" pan="90" description=""/>
+      <hotspot url="{node26}" target="$fwd" skinid="ht_node" id="Point03" tilt="0" title="IMG_20220529_112021_00_765.insp" distance="18.6004" pan="125.939" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node25">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node25/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start fov="70.73" tilt="-13.28" pan="-139.54" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 11:19 SA" latitude="10.676417" info="" title="IMG_20220529_111930_00_756.insp" author="" longitude="105.072278" nodeid="node25" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node24}" target="$fwd" skinid="ht_node" id="Point01" tilt="0" title="Gioi Trung Ngan" distance="15.1885" pan="-90" description=""/>
+      <hotspot url="{node26}" target="$fwd" skinid="ht_node" id="Point02" tilt="0" title="IMG_20220529_112021_00_765.insp" distance="10.9179" pan="-179.323" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node26">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node26/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start fov="70.73" tilt="-15.78" pan="-119.99" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 11:20 SA" latitude="10.67631882" info="" title="IMG_20220529_112021_00_765.insp" author="" longitude="105.07227918" nodeid="node26" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot url="{node25}" target="$fwd" skinid="ht_node" id="Point01" tilt="0" title="IMG_20220529_111930_00_756.insp" distance="10.9179" pan="0.676671" description=""/>
+      <hotspot url="{node24}" target="$fwd" skinid="ht_node" id="Point02" tilt="0" title="Gioi Trung Ngan" distance="18.6004" pan="-54.0606" description=""/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node27">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node27/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start fov="70.73" tilt="0.41" pan="-167.62" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 11:21 SA" latitude="10.676306" info="" title="IMG_20220529_112133_00_774.insp" author="" longitude="105.072611" nodeid="node27" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node28">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node28/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start fov="100" tilt="0" pan="0" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 11:22 SA" latitude="10.676194" info="" title="IMG_20220529_112211_00_783.insp" author="" longitude="105.072528" nodeid="node28" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node29">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node29/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start fov="70.73" tilt="-22.92" pan="0.78" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 11:22 SA" latitude="10.676250" info="" title="IMG_20220529_112232_00_792.insp" author="" longitude="105.072528" nodeid="node29" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node1">
+    <input levelingpitch="0" width="1520" height="1520" levelbias="0.400" levelingroll="0" levelbiashidpi="1.000" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" overlap="1">
+      <level width="1520" height="1520" predecode="0" preload="0"/>
+      <level width="760" height="760" predecode="0" preload="0"/>
+      <level width="380" height="380" predecode="1" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start fov="70.73" tilt="1.26" pan="175.8" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min fovpixel="1" tilt="-90" pan="0"/>
+      <max fovstereographic="270" fov="70.73" tilt="90" scaletofit="1" pan="360" fovfisheye="360"/>
+    </view>
+    <userdata comment="" datetime="29/05/2022 11:23 SA" latitude="10.676028" info="" title="IMG_20220529_112313_00_801.insp" author="" longitude="105.072417" nodeid="node1" tags="PTS" copyright="" source="" description="" customnodeid=""/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label backgroundalpha="1" borderalpha="1" textalpha="1" background="1" backgroundcolor="0xffffff" border="1" width="180" height="20" bordercolor="0x000000" textcolor="0x000000" enabled="1" borderradius="1" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" zoomfov="20" zoomin="0" zoomout="0" softedge="0" zoomoutpause="1" type="crossdissolve" blendtime="1" enabled="1" zoomspeed="2"/>
+    <autorotate nodedelay="0.00" noderandom="1" nodefilter="" delay="10.00" returntohorizon="0.000" enabled="1" startloaded="0" speed="0.050" useanimation="0"/>
+    <flyintransition enabled="1" speed="0.01"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertcontrol="1" lockedmouse="0" contextfullscreen="1" sensitivity="8" lockedkeyboard="0" lockedwheel="0" invertwheel="0" simulatemass="1" contextprojections="0" rubberband="0" speedwheel="1" dblclickfullscreen="0"/>
+  </panorama>
+  <masternode>
+    <userdata comment="" datetime="" latitude="" info="" title="" author="" longitude="" nodeid="master" tags="" copyright="" source="" description="" customnodeid=""/>
+  </masternode>
+  <map mapprovider="custom" mapmaxzoom="18" id="Map01" mapstyle="streets" type="web" title="" mapurltemplate="http://mt0.google.com/vt/lyrs=s&amp;hl=vi&amp;x={x}&amp;y={y}&amp;z={z}"/>
+  <map mapprovider="openstreetmap" mapmaxzoom="18" id="Map02" mapstyle="streets" type="web" title="" mapurltemplate="http://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"/>
+</tour>
